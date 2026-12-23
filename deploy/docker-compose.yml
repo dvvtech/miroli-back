@@ -1,6 +1,6 @@
 services:
   scanbox_api:        
-    image: ghcr.io/dvvtech/miroli-back-back:latest      
+    image: ghcr.io/dvvtech/miroli-back:latest      
     environment:
       - ASPNETCORE_ENVIRONMENT=Prod          
     networks:
