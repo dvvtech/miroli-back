@@ -5,7 +5,7 @@ namespace Miroli.Api.Controllers
 {
     //https://api.miroli.tech/tests/run
 
-    [Route("api/tests")]
+    [Route("tests")]
     [ApiController]
     public class TestController : ControllerBase
     {
