@@ -1,5 +1,5 @@
 services:
-  scanbox_api:        
+  miroli_api:        
     image: ghcr.io/dvvtech/miroli-back:latest      
     environment:
       - ASPNETCORE_ENVIRONMENT=Prod          
@@ -17,7 +17,7 @@ services:
         - "traefik.http.routers.miroli-api.tls.certresolver=letsencrypt"     
         - "traefik.http.services.miroli-api.loadbalancer.server.port=8080"
         - "traefik.http.middlewares.miroli-stripprefix.stripprefix.prefixes=/"
-        - "traefik.http.routers.miroli-api.middlewares=scanbox-stripprefix"
+        - "traefik.http.routers.miroli-api.middlewares=miroli-stripprefix"
 
 networks:
   public-network5:
