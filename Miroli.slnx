@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/deploy/">
+    <File Path="depoy/docker-compose.yml" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/Miroli.Api/Miroli.Api.csproj" />
   </Folder>
